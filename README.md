@@ -1,7 +1,7 @@
 ![MasterHead](https://b1463816.smushcdn.com/1463816/wp-content/uploads/2015/04/banner-mobile-app.png?lossy=2&strip=1&webp=1)
 
 <h1 align="center">Hi 👋, I'm Erol Demirci</h1>
-<h3 align="center">A passionate Mobile Developer</h3>
+<h3 align="center">A passionate Full Stack Mobile Developer</h3>
 
 - 🔭 I’m currently working as **Software Developer**
 
