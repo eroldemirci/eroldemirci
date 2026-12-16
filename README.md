@@ -18,4 +18,3 @@
 <a href="https://linkedin.com/in/erol-demirci" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="erol-demirci" height="30" width="40" /></a>
 </p>
 
-<p align="left"><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=eroldemirci&show_icons=true&locale=en&layout=compact" alt="eroldemirci" /></p>
